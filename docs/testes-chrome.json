@@ -1,0 +1,143 @@
+{
+  "navegador": "chrome",
+  "larguras": [
+    {
+      "largura": 320,
+      "pagina": 320,
+      "imagens": true,
+      "fonte": true,
+      "linksInternos": [],
+      "h1": 1,
+      "animacoes": 0
+    },
+    {
+      "largura": 375,
+      "pagina": 375,
+      "imagens": true,
+      "fonte": true,
+      "linksInternos": [],
+      "h1": 1,
+      "animacoes": 0
+    },
+    {
+      "largura": 390,
+      "pagina": 390,
+      "imagens": true,
+      "fonte": true,
+      "linksInternos": [],
+      "h1": 1,
+      "animacoes": 0
+    },
+    {
+      "largura": 430,
+      "pagina": 430,
+      "imagens": true,
+      "fonte": true,
+      "linksInternos": [],
+      "h1": 1,
+      "animacoes": 0
+    },
+    {
+      "largura": 768,
+      "pagina": 768,
+      "imagens": true,
+      "fonte": true,
+      "linksInternos": [],
+      "h1": 1,
+      "animacoes": 0
+    },
+    {
+      "largura": 1024,
+      "pagina": 1024,
+      "imagens": true,
+      "fonte": true,
+      "linksInternos": [],
+      "h1": 1,
+      "animacoes": 0
+    },
+    {
+      "largura": 1280,
+      "pagina": 1280,
+      "imagens": true,
+      "fonte": true,
+      "linksInternos": [],
+      "h1": 1,
+      "animacoes": 0
+    },
+    {
+      "largura": 1440,
+      "pagina": 1440,
+      "imagens": true,
+      "fonte": true,
+      "linksInternos": [],
+      "h1": 1,
+      "animacoes": 0
+    },
+    {
+      "largura": 1920,
+      "pagina": 1920,
+      "imagens": true,
+      "fonte": true,
+      "linksInternos": [],
+      "h1": 1,
+      "animacoes": 0
+    }
+  ],
+  "acessibilidade": [
+    {
+      "estado": "390",
+      "violacoes": 0
+    },
+    {
+      "estado": "768",
+      "violacoes": 0
+    },
+    {
+      "estado": "1440",
+      "violacoes": 0
+    },
+    {
+      "estado": "menu aberto",
+      "violacoes": 0
+    }
+  ],
+  "fluxos": [
+    {
+      "id": "pmoc",
+      "ambiente": "comercial",
+      "comObservacao": true
+    },
+    {
+      "id": "higienizacao",
+      "ambiente": "residencial",
+      "comObservacao": false
+    },
+    {
+      "id": "orientacao",
+      "ambiente": "comercial",
+      "comObservacao": true
+    }
+  ],
+  "desempenho": [
+    {
+      "lcp": 1084,
+      "cls": 0.0000035392761929115563,
+      "recursos": 8,
+      "bytes": 213577
+    },
+    {
+      "lcp": 1060,
+      "cls": 0.0000035392761929115563,
+      "recursos": 8,
+      "bytes": 213577
+    },
+    {
+      "lcp": 1092,
+      "cls": 0.0000035392761929115563,
+      "recursos": 8,
+      "bytes": 213577
+    }
+  ],
+  "erros": [],
+  "versao": "158.0.8127.38"
+}
