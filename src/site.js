@@ -4,12 +4,28 @@ const menu = document.querySelector('.menu');
 const itensNav = document.querySelectorAll('.nav-desktop a');
 pedido.hidden = false;
 
+const seletorVista = document.querySelector('.troca-vista');
+seletorVista.hidden = false;
+seletorVista.addEventListener('click', event => {
+  const escolha = event.target.closest('button');
+  if (!escolha) return;
+  for (const botao of seletorVista.querySelectorAll('button')) {
+    const ativo = botao === escolha;
+    botao.setAttribute('aria-pressed', String(ativo));
+    document.getElementById(botao.getAttribute('aria-controls')).hidden = !ativo;
+  }
+  const legenda = seletorVista.parentElement.querySelector('.endereco-visor');
+  legenda.textContent = escolha.getAttribute('aria-controls') === 'vista-split'
+    ? 'Split de parede'
+    : legenda.dataset.local;
+});
+
 function restaurarServico() {
   const escolhido = new URL(location.href).searchParams.get('servico');
   servico.value = escolhido || '';
 }
 restaurarServico();
-window.addEventListener('popstate', restaurarServico);
+if (location.protocol !== 'file:') window.addEventListener('popstate', restaurarServico);
 
 document.addEventListener('click', event => {
   const link = event.target.closest('a');
@@ -17,7 +33,8 @@ document.addEventListener('click', event => {
   if (!link?.dataset.servico || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
   event.preventDefault();
   servico.value = link.dataset.servico;
-  history.pushState(null,'',link.href);
+  if (location.protocol === 'file:') location.hash = 'orcamento';
+  else history.pushState(null,'',link.href);
   const destino = document.getElementById('orcamento');
   destino.focus({preventScroll:true});
   destino.scrollIntoView();
@@ -37,6 +54,7 @@ window.matchMedia('(min-width:47.51rem)').addEventListener('change', event => {
 });
 
 servico.addEventListener('change', () => {
+  if (location.protocol === 'file:') return;
   const url = new URL(location.href);
   if (servico.value) url.searchParams.set('servico', servico.value);
   else url.searchParams.delete('servico');

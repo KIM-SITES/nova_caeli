@@ -11,12 +11,12 @@ export const empresa = {
 };
 
 export const imagens = {
-  marca: '/assets/brand/nova-caeli.png',
-  marcaClara: '/assets/brand/nova-caeli-clara.png',
-  split: '/assets/diagramas/split.svg',
-  filtro: '/assets/diagramas/filtro.svg',
-  recepcao: '/assets/fotos/recepcao.webp',
-  recepcaoMenor: '/assets/fotos/recepcao-400.webp',
+  marca: './assets/brand/nova-caeli.png',
+  marcaClara: './assets/brand/nova-caeli-clara.png',
+  split: './assets/diagramas/split.svg',
+  filtro: './assets/diagramas/filtro.svg',
+  recepcao: './assets/fotos/recepcao.webp',
+  recepcaoMenor: './assets/fotos/recepcao-400.webp',
 };
 
 export const servicos = [

@@ -17,7 +17,7 @@ return `<!doctype html>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${titulo}</title><meta name="description" content="${descricao}"><meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#f6f8f4"><meta name="page-type" content="service"><meta name="site-kind" content="service"><meta property="og:locale" content="pt_BR"><meta property="og:type" content="website"><meta property="og:title" content="${titulo}"><meta property="og:description" content="${descricao}">
-<link rel="icon" href="/assets/brand/simbolo.png"><link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/estilo.css"><script type="module" src="/site.js"></script>
+<link rel="icon" href="./assets/brand/simbolo.png"><link rel="stylesheet" href="./estilo.css"><script defer src="./site.js"></script>
 <script type="application/ld+json">${JSON.stringify(schema)}</script></head><body>
 <a class="pular" href="#principal">Pular para o conteúdo</a>
 <header class="cabecalho"><div class="wrap cab-inner"><a class="marca-link" href="#inicio" aria-label="Nova Caeli, início">${marca()}</a>
@@ -28,12 +28,13 @@ return `<!doctype html>
 <section class="hero" id="inicio" aria-labelledby="titulo"><div class="wrap">
 <div class="hero-grid"><div class="hero-copy" data-enter>
 <p class="localidade">${icone('pino')} ${e.cidade} <span>/</span> São Paulo</p>
-<h1 id="titulo">Climatização com <em>precisão e cuidado.</em></h1>
+<h1 id="titulo">Climatização<br> com precisão<br> <em>e cuidado.</em></h1>
 <p class="lead">Instalação, higienização e manutenção de ar&#8209;condicionado para a sua casa ou empresa.</p>
 <div class="acoes">${pedir()}<a class="secundario" href="#servicos">Conhecer serviços</a></div></div>
-<div class="prancha" data-visual><div class="prancha-top"><span>Unidade interna</span><span>Split de parede</span></div>
-<img src="${imagens.split}" width="600" height="440" alt="Desenho de um split de parede com entrada de ar pela parte superior e saída pelas aletas inferiores." fetchpriority="high">
-<div class="prancha-base"><span class="regua" aria-hidden="true"></span><span>Vista técnica</span></div></div></div>
+<div class="visor" data-visual>
+<div class="vista-recepcao" id="vista-recepcao"><img src="${imagens.recepcao}" srcset="${imagens.recepcaoMenor} 400w, ${imagens.recepcao} 684w" sizes="(max-width:760px) 90vw, 47vw" width="684" height="624" alt="Orquídeas na entrada e a marca Nova Caeli na parede da recepção em Avaré." fetchpriority="high"></div>
+<div class="prancha" id="vista-split" hidden><img src="${imagens.split}" width="600" height="440" alt="Split de parede com entrada de ar pela parte superior e saída pelas aletas inferiores."></div>
+<div class="visor-base"><div class="troca-vista" role="group" aria-label="Escolher imagem" hidden><button type="button" aria-controls="vista-recepcao" aria-pressed="true">Recepção</button><button type="button" aria-controls="vista-split" aria-pressed="false">Vista técnica</button></div><span class="endereco-visor" data-local="${e.cidade} — ${e.uf}">${e.cidade} — ${e.uf}</span></div></div></div>
 <div class="equip"><p>Equipamentos atendidos</p><ul>${equipamentos.map(([nome,i])=>`<li>${icone(i)}${nome}</li>`).join('')}</ul></div></div></section>
 
 <section id="servicos" class="bloco"><div class="wrap dupla catalogo"><div class="intro"><p class="categoria">Serviços</p><h2>Do primeiro aparelho à manutenção.</h2><p>Escolha o que você precisa para conhecer o serviço e pedir um orçamento.</p></div>
